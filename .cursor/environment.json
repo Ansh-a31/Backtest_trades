@@ -1,0 +1,10 @@
+{
+  "name": "Backtest Trades",
+  "install": "pip install -r requirements.txt && pip install -e .",
+  "terminals": [
+    {
+      "name": "pytest",
+      "command": "pytest"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backtest-trades"
+version = "0.1.0"
+description = "Event-driven backtester for trading strategies on OHLCV bars."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anshuman Kumar" }]
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+backtest-trades = "backtest_trades.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["backtest_trades*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
